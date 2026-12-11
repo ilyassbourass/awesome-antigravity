@@ -27,6 +27,7 @@
 - **[Antigravity Rewind](https://github.com/ilyassbourass/antigravity-rewind)** — The surgical time machine, in-chat undo engine, and conversation manager for Google Antigravity. Safely roll back turns, purge context-polluting refusal blocks (*"I cannot assist with that"*), fix runaway thinking loops, create lossless SQLite snapshots, and restart Antigravity with 1-click. Available as a zero-install Windows binary (`.exe`).
 - **[Antigravity CLI (`agy`)](https://antigravity.google)** — The official command-line interface for running Antigravity sessions in headless environments, CI pipelines, and automated script runners.
 - **[Freebuff Baseline Windows](https://github.com/ilyassbourass/freebuff-baseline-windows)** — Optimized compatibility runtime for running agentic developer tools on older Windows x64 CPUs lacking AVX2 instructions.
+- **[agy-powerline](https://github.com/wassim-azi/agy-powerline)** — Zero-dependency statusline for the Antigravity CLI (`agy`) showing the model, Gemini and Claude 5h/7d quotas with pace markers, context usage, tokens and cost, and Git status, with 24 themes and terminal and browser configurators. Website: [agy-powerline.com](https://agy-powerline.com/).
 
 ---
 
